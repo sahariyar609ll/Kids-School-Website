@@ -1,0 +1,116 @@
+.open-sans-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800px;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body hr{
+    display: none;
+}
+/* nav related styles */
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+nav ul{
+    display: flex;
+}
+nav li{
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    margin-right: 30px;
+}
+.nav-title{
+    font-size: 2rem;
+    font-weight: bold;
+}
+.list-1 a{
+    color: orange;
+}
+.list-2 a{
+    color: skyblue;
+}
+.list-3 a{
+    color: #05D4DF;
+}
+.list-4 a{
+    color: #5D58EF;
+}
+.btn-primary{
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+/* banner related styles */
+.banner{
+    display: flex;
+    align-items: center;
+    margin-left: 120px;
+    margin-right: 120px;
+    gap: 50px;
+}
+.banner-title{
+    font-size: 4rem;
+    font-weight: bold;
+}
+.banner-title .span-1{
+    color: orange;
+}
+.banner-title .span-2{
+    color: skyblue;
+}
+.banner-btn{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* responsive media query */
+@media screen and (max-width:576px) {
+    .banner{
+        flex-direction: column-reverse;
+        margin: 10px;
+    }
+    .banner-title{
+        font-size: 2.5rem;
+    }
+    .banner-img img{
+        width: 100%;
+    }
+    .banner-contant{
+        text-align: center;
+    }
+    nav{
+        flex-direction: column;
+        justify-content: center;
+    }
+}
