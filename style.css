@@ -1,80 +1,332 @@
 .open-sans-font {
-  font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 800px;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800px;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
 }
-body hr{
-    display: none;
+
+.hr {
+    color: orange;
 }
+
 /* nav related styles */
-nav{
+nav {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
 }
-nav ul{
+
+nav ul {
     display: flex;
 }
-nav li{
+
+nav li {
     list-style: none;
 }
-nav a{
+
+nav a {
     text-decoration: none;
     margin-right: 30px;
 }
-.nav-title{
+
+.nav-title {
     font-size: 2rem;
     font-weight: bold;
 }
-.list-1 a{
+
+.list-1 a {
     color: orange;
 }
-.list-2 a{
+
+.list-2 a {
     color: skyblue;
 }
-.list-3 a{
+
+.list-3 a {
     color: #05D4DF;
 }
-.list-4 a{
+
+.list-4 a {
     color: #5D58EF;
 }
-.btn-primary{
+
+.btn-primary {
     background-color: orange;
     color: white;
     border: none;
     padding: 10px 30px;
     border-radius: 10px;
 }
+
 /* banner related styles */
-.banner{
+.banner {
     display: flex;
     align-items: center;
     margin-left: 120px;
     margin-right: 120px;
     gap: 50px;
 }
-.banner-title{
+
+.banner-title {
     font-size: 4rem;
     font-weight: bold;
 }
-.banner-title .span-1{
+
+.banner-title .span-1 {
     color: orange;
 }
-.banner-title .span-2{
+
+.banner-title .span-2 {
     color: skyblue;
 }
-.banner-btn{
+
+.banner-btn {
     background-color: black;
     color: white;
     padding: 10px 20px;
     border-radius: 10px;
 }
 
+/* curriculam section styles */
+.curriculam-title {
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 80px;
+    background-image: url("assets/bg.png");
+    background-repeat: no-repeat;
+}
 
+.card-container {
+    display: flex;
+    margin: 0 140px;
+    gap: 28px;
+}
 
+.card {
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    padding: 40px 60px;
+    border-radius: 18px;
+    background: linear-gradient(to bottom, #d9eaf3, #ffffff);
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.card-description {
+    color: #808080;
+    font-size: 15px;
+}
+
+.card-btn-1 {
+    color: #64C8FF;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-btn-2 {
+    color: #F0AA00;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-btn-3 {
+    color: #8700FF;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#card-2 {
+    background: linear-gradient(to bottom, #FFF4DC, #ffffff);
+}
+
+#card-3 {
+    background: linear-gradient(to bottom, #F2E8FF, #ffffff);
+}
+
+/* than section styles */
+.than {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 60px;
+    /* margin: 0 auto; */
+}
+
+.than-1 {
+    width: 80px;
+    height: 80px;
+    border: 1px solid orange;
+    background-color: orange;
+    border-radius: 50%;
+    text-align: center;
+    align-items: center;
+    color: white;
+}
+
+.than-2 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid orange;
+    background-color: orange;
+    border-radius: 50%;
+    text-align: center;
+    align-items: center;
+    color: white;
+}
+
+/* storys section styles */
+.stories {
+    padding-left: 140px;
+    padding-right: 140px;
+    /* padding-bottom: 190px; */
+    background: linear-gradient(to top, #f7e1bd, #FFFFFF);
+    position: relative;
+}
+
+.stories-title {
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 80px;
+    background-image: url("assets/bg.png");
+    background-repeat: no-repeat;
+}
+
+.story-container {
+    display: grid;
+    grid-template-columns: repeat(1, 540px) 290px 290px;
+    gap: 20px;
+}
+
+.story {
+    /* border: 1px solid red; */
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    background-color: white;
+}
+
+.story img {
+    border-radius: 20px;
+}
+
+.story-contant {
+    padding: 30px;
+}
+
+#story-1 {
+    grid-row: span 3;
+}
+
+.story-btn {
+    text-align: center;
+    margin-top: 80px;
+    padding-bottom: 60px;
+}
+
+#story-btn {
+    padding: 10px 40px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+}
+
+.story-title-1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.story-description {
+    color: #666666;
+    font-size: 15px;
+    font-weight: 500px;
+}
+
+.story-title {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.story-date {
+    width: 174px;
+    padding: 15px 19px;
+    border-radius: 40px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500px;
+    position: relative;
+    top: -80px;
+}
+
+#story-date-1 {
+    background-color: #3CD8E8;
+    color: white;
+}
+
+#story-date-2 {
+    background-color: #95B226;
+    color: white;
+}
+
+#story-date-3 {
+    background-color: #5D58F0;
+    color: white;
+}
+
+#story-date-4 {
+    background-color: #95B226;
+    color: white;
+}
+
+#story-date-5 {
+    background-color: #95B226;
+    color: white;
+}
+
+/* footer related styles */
+footer {
+    background-color: #01ACFD;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 120px 150px 220px 140px;
+    gap: 150px;
+}
+
+.footer-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.footer-description {
+    font-size: 20px;
+}
+
+.about-school,
+.touch {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+ul li {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+ul a {
+    text-decoration: none;
+    color: white;
+}
 
 
 
@@ -96,21 +348,94 @@ nav a{
 
 /* responsive media query */
 @media screen and (max-width:576px) {
-    .banner{
+    .banner {
         flex-direction: column-reverse;
         margin: 10px;
     }
-    .banner-title{
+
+    .banner-title {
         font-size: 2.5rem;
     }
-    .banner-img img{
+
+    hr {
+        color: orange;
+    }
+
+    .banner-img img {
         width: 100%;
     }
-    .banner-contant{
+
+    .banner-contant {
         text-align: center;
     }
-    nav{
+
+    nav {
         flex-direction: column;
         justify-content: center;
+    }
+
+    .card-container {
+        flex-direction: column;
+        margin: 10px;
+    }
+
+    .stories {
+        padding: 10px;
+    }
+
+    .story-container img {
+        width: 100%;
+    }
+
+    .story-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .story-date {
+        width: 100px;
+    }
+
+    #story-1 {
+        grid-row: none;
+    }
+    .story-date{
+        width: 150px;
+    }
+    .footer {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .than {
+        display: none;
+    }
+
+    .story-btn {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    footer {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* hr media query */
+@media screen and (min-width:900px) {
+    hr {
+        display: none;
     }
 }
